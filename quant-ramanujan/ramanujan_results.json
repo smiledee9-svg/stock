@@ -17,48 +17,48 @@
     "winRatePct": 59.26,
     "profitFactor": 1.1,
     "totalFeesPaid": 12382.37,
-    "bnhReturnPct": 47.09,
+    "bnhReturnPct": 46.6,
     "bnhMaxDrawdownPct": -18.99,
-    "currentPrice": 151.5
+    "currentPrice": 151.0
   },
   "predictiveIntelligence": {
     "lastDate": "2026-12-15",
-    "lastPrice": 151.5,
+    "lastPrice": 151.0,
     "dynamicDeltaPct": 4.99,
     "expectedRange": {
-      "floor": 143.95,
-      "ceiling": 159.05,
-      "spreadThb": 15.1
+      "floor": 143.46,
+      "ceiling": 158.54,
+      "spreadThb": 15.08
     },
     "scenarios": {
       "bullishInflection": {
         "name": "จุดกลับตัวคลื่นสอดคล้อง (Harmonic Inflection Trigger)",
-        "triggerPrice": 154.22,
-        "changePct": "+1.8%",
-        "description": "ราคาปิดยืนเหนือ ฿154.22 คลื่นสัปดาห์ V5 และเดือน V20 ตัดขึ้นบวกพร้อมกัน (Phase Coherence >= 0.25)",
+        "triggerPrice": 153.98,
+        "changePct": "+1.97%",
+        "description": "ราคาปิดยืนเหนือ ฿153.98 คลื่นสัปดาห์ V5 และเดือน V20 ตัดขึ้นบวกพร้อมกัน (Phase Coherence >= 0.25)",
         "actionPlan": "จับตาใกล้ชิด เตรียมตั้งรับไม้แรกหยั่งเชิง (Watchlist / Ready to Probe)",
         "statusBadge": "🟢 TRIGGER WATCH"
       },
       "resonanceBreakout": {
         "name": "จุดระเบิดเบรกเอาท์เต็มสูบ (Full Resonance Breakout)",
-        "triggerPrice": 160.0,
-        "changePct": "+5.61%",
-        "description": "ราคาปิดทะลุ ฿160.00 ทะลุกรอบไซด์เวย์ ER >= 0.26 วอลุ่มพร้อมคลื่นสอดคล้องสูงสุด",
+        "triggerPrice": 160.25,
+        "changePct": "+6.13%",
+        "description": "ราคาปิดทะลุ ฿160.25 ทะลุกรอบไซด์เวย์ ER >= 0.26 วอลุ่มพร้อมคลื่นสอดคล้องสูงสุด",
         "actionPlan": "เปิดรอบซื้อไม้แรกตามระบบทันที (BUY Entry Stage 1)",
         "statusBadge": "⚡ FULL BUY"
       },
       "neutralHolding": {
         "name": "โซนถือเงินสดปลอดภัย (Neutral Cash Zone)",
-        "rangeText": "฿143.95 - ฿154.22",
+        "rangeText": "฿143.46 - ฿153.98",
         "description": "คลื่นความเร็วยังไม่เข้าเกณฑ์คู่ ตลาดยังแกว่งตัวรอเลือกข้าง",
         "actionPlan": "ถือเงินสด 100% สบายใจ ปล่อยคนอื่นติดดอย ไม่มีความเสี่ยง (HOLD 100% CASH)",
         "statusBadge": "⚪ HOLD CASH"
       },
       "bearishRisk": {
         "name": "จุดเตือนระวังพักฐานลึก (Dynamic Floor Breakdown)",
-        "triggerPrice": 143.95,
+        "triggerPrice": 143.46,
         "changePct": "-4.99%",
-        "description": "ราคาหลุดต่ำกว่า ฿143.95 (หลุดกรอบล่าง Delta_t ของรามานุจัน)",
+        "description": "ราคาหลุดต่ำกว่า ฿143.46 (หลุดกรอบล่าง Delta_t ของรามานุจัน)",
         "actionPlan": "ห้ามเข้ารับมีดเด็ดขาด นั่งทับมือรอคลื่นสงบ (AVOID DROP)",
         "statusBadge": "🔴 DANGER AVOID"
       }
@@ -21856,16 +21856,16 @@
       "open": 153.0,
       "high": 153.0,
       "low": 151.0,
-      "close": 151.5,
-      "volume": 9048693.0,
-      "v_micro": -0.9882,
-      "v_macro": -0.6517,
-      "rho_ram": 0.919,
-      "er": 0.158,
+      "close": 151.0,
+      "volume": 9235032.0,
+      "v_micro": -1.1559,
+      "v_macro": -0.7527,
+      "rho_ram": 0.915,
+      "er": 0.2,
       "dynamic_delta": 0.0499,
-      "r_q": 0.617,
-      "z_t": -0.914,
-      "ema_trend": 152.45,
+      "r_q": 0.6179,
+      "z_t": -1.14,
+      "ema_trend": 152.43,
       "confidence_pct": 38.7,
       "signal": "HOLD",
       "signal_detail": "",
