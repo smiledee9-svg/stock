@@ -2,7 +2,7 @@
   "summary": {
     "symbol": "SCB.BK",
     "period": "4 Years (Daily SET)",
-    "totalCandles": 969,
+    "totalCandles": 968,
     "initialCapital": 500000.0,
     "finalEquity": 503875.74,
     "totalReturnPct": 0.78,
@@ -17,48 +17,48 @@
     "winRatePct": 59.26,
     "profitFactor": 1.1,
     "totalFeesPaid": 12382.37,
-    "bnhReturnPct": 46.19,
+    "bnhReturnPct": 46.67,
     "bnhMaxDrawdownPct": -18.99,
-    "currentPrice": 153.5
+    "currentPrice": 154.0
   },
   "predictiveIntelligence": {
-    "lastDate": "2026-12-23",
-    "lastPrice": 153.5,
-    "dynamicDeltaPct": 1.5,
+    "lastDate": "2026-12-22",
+    "lastPrice": 154.0,
+    "dynamicDeltaPct": 4.9,
     "expectedRange": {
-      "floor": 151.2,
-      "ceiling": 155.8,
-      "spreadThb": 4.6
+      "floor": 146.46,
+      "ceiling": 161.54,
+      "spreadThb": 15.08
     },
     "scenarios": {
       "bullishInflection": {
         "name": "จุดกลับตัวคลื่นสอดคล้อง (Harmonic Inflection Trigger)",
-        "triggerPrice": 154.18,
-        "changePct": "+0.44%",
-        "description": "ราคาปิดยืนเหนือ ฿154.18 คลื่นสัปดาห์ V5 และเดือน V20 ตัดขึ้นบวกพร้อมกัน (Phase Coherence >= 0.25)",
+        "triggerPrice": 154.17,
+        "changePct": "+0.11%",
+        "description": "ราคาปิดยืนเหนือ ฿154.17 คลื่นสัปดาห์ V5 และเดือน V20 ตัดขึ้นบวกพร้อมกัน (Phase Coherence >= 0.25)",
         "actionPlan": "จับตาใกล้ชิด เตรียมตั้งรับไม้แรกหยั่งเชิง (Watchlist / Ready to Probe)",
         "statusBadge": "🟢 TRIGGER WATCH"
       },
       "resonanceBreakout": {
         "name": "จุดระเบิดเบรกเอาท์เต็มสูบ (Full Resonance Breakout)",
-        "triggerPrice": 158.75,
-        "changePct": "+3.42%",
-        "description": "ราคาปิดทะลุ ฿158.75 ทะลุกรอบไซด์เวย์ ER >= 0.26 วอลุ่มพร้อมคลื่นสอดคล้องสูงสุด",
+        "triggerPrice": 157.75,
+        "changePct": "+2.44%",
+        "description": "ราคาปิดทะลุ ฿157.75 ทะลุกรอบไซด์เวย์ ER >= 0.26 วอลุ่มพร้อมคลื่นสอดคล้องสูงสุด",
         "actionPlan": "เปิดรอบซื้อไม้แรกตามระบบทันที (BUY Entry Stage 1)",
         "statusBadge": "⚡ FULL BUY"
       },
       "neutralHolding": {
         "name": "โซนถือเงินสดปลอดภัย (Neutral Cash Zone)",
-        "rangeText": "฿151.20 - ฿154.18",
+        "rangeText": "฿146.46 - ฿154.17",
         "description": "คลื่นความเร็วยังไม่เข้าเกณฑ์คู่ ตลาดยังแกว่งตัวรอเลือกข้าง",
         "actionPlan": "ถือเงินสด 100% สบายใจ ปล่อยคนอื่นติดดอย ไม่มีความเสี่ยง (HOLD 100% CASH)",
         "statusBadge": "⚪ HOLD CASH"
       },
       "bearishRisk": {
         "name": "จุดเตือนระวังพักฐานลึก (Dynamic Floor Breakdown)",
-        "triggerPrice": 151.2,
-        "changePct": "-1.5%",
-        "description": "ราคาหลุดต่ำกว่า ฿151.20 (หลุดกรอบล่าง Delta_t ของรามานุจัน)",
+        "triggerPrice": 146.46,
+        "changePct": "-4.9%",
+        "description": "ราคาหลุดต่ำกว่า ฿146.46 (หลุดกรอบล่าง Delta_t ของรามานุจัน)",
         "actionPlan": "ห้ามเข้ารับมีดเด็ดขาด นั่งทับมือรอคลื่นสงบ (AVOID DROP)",
         "statusBadge": "🔴 DANGER AVOID"
       }
@@ -21823,28 +21823,6 @@
       "z_t": 0.685,
       "ema_trend": 152.38,
       "confidence_pct": 56.0,
-      "signal": "HOLD",
-      "signal_detail": "",
-      "trailing_stop": null,
-      "equity": 503875.74
-    },
-    {
-      "time": "2026-12-23",
-      "timestamp": 1797994800,
-      "open": 153.5,
-      "high": 154.5,
-      "low": 153.0,
-      "close": 153.5,
-      "volume": 6679973.0,
-      "v_micro": -0.1686,
-      "v_macro": 0.4573,
-      "rho_ram": -0.649,
-      "er": 0.111,
-      "dynamic_delta": 0.015,
-      "r_q": 0.4131,
-      "z_t": -0.23,
-      "ema_trend": 152.42,
-      "confidence_pct": 27.2,
       "signal": "HOLD",
       "signal_detail": "",
       "trailing_stop": null,
